@@ -2,7 +2,7 @@ name: tests
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   pull_request:
 
 jobs:
@@ -31,7 +31,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: hf-ruaccent-tiny2.1-v1
-      - run: pip install .[test]
+      - run: pip install .[legacy,test]
       - run: pytest -q
         env:
           RUACCENT_TEST_MODELS: "1"

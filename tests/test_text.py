@@ -1,7 +1,7 @@
 import pytest
 
-from ruaccent.text_postprocessor import fix_capital, transfer_stress
-from ruaccent.text_preprocessor import TextPreprocessor
+from ruaccent.legacy.text_postprocessor import fix_capital, transfer_stress
+from ruaccent.legacy.text_preprocessor import TextPreprocessor
 
 
 @pytest.mark.parametrize("text", [

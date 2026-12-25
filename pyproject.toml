@@ -12,12 +12,12 @@ authors = [{ name = "Denis Petrov", email = "arduino4b@gmail.com" }]
 requires-python = ">=3.9"
 dynamic = ["version"]
 dependencies = [
-    "huggingface_hub>=0.23",
     "numpy",
     "onnxruntime",
     "razdel",
-    "transformers>=4.30",
 ]
+
+
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
@@ -28,14 +28,23 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
+# the 1.x engine (ruaccent.legacy) brings its own tokenizers; the v2 engine needs nothing beyond the base set
+legacy = ["transformers>=4.30", "huggingface_hub>=0.23"]
 test = ["pytest"]
+
+[project.scripts]
+ruaccent = "ruaccent.__main__:main"
 
 [project.urls]
 Homepage = "https://github.com/Den4ikAI/ruaccent"
 Models = "https://huggingface.co/ruaccent/accentuator"
+"Models v2" = "https://huggingface.co/ruaccent/accentuator-v2"
 
 [tool.setuptools]
-packages = ["ruaccent"]
+packages = ["ruaccent", "ruaccent.v2", "ruaccent.legacy"]
+
+[tool.setuptools.package-data]
+"ruaccent.v2" = ["data/*.json"]
 
 [tool.setuptools.dynamic]
 version = { attr = "ruaccent.__version__" }

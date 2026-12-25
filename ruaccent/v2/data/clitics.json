@@ -1,0 +1,122 @@
+{
+ "source": "Zaliznyak 2010 grammar dictionary (CC BY-NC), entries marked «без удар.»",
+ "levels": {
+  "always": "без удар.",
+  "normal": "нормально без удар.",
+  "often": "часто без удар."
+ },
+ "note": "one-vowel words are omitted: the model does not mark them anyway",
+ "clitics": [
+  {
+   "word": "-нибудь",
+   "level": "always",
+   "tags": "част."
+  },
+  {
+   "word": "безо",
+   "level": "normal",
+   "tags": "предл."
+  },
+  {
+   "word": "ввиду",
+   "level": "often",
+   "tags": "предл."
+  },
+  {
+   "word": "дескать",
+   "level": "often",
+   "tags": "вводн."
+  },
+  {
+   "word": "ещё",
+   "level": "often",
+   "tags": "н; част."
+  },
+  {
+   "word": "из-подо",
+   "level": "normal",
+   "tags": "предл."
+  },
+  {
+   "word": "изо",
+   "level": "normal",
+   "tags": "предл."
+  },
+  {
+   "word": "коли",
+   "level": "often",
+   "tags": "союз"
+  },
+  {
+   "word": "между",
+   "level": "often",
+   "tags": "предл."
+  },
+  {
+   "word": "обо",
+   "level": "always",
+   "tags": "предл."
+  },
+  {
+   "word": "ото",
+   "level": "normal",
+   "tags": "предл."
+  },
+  {
+   "word": "передо",
+   "level": "often",
+   "tags": "предл."
+  },
+  {
+   "word": "подо",
+   "level": "normal",
+   "tags": "предл."
+  },
+  {
+   "word": "предо",
+   "level": "normal",
+   "tags": "предл."
+  },
+  {
+   "word": "промеж",
+   "level": "often",
+   "tags": "предл."
+  },
+  {
+   "word": "середь",
+   "level": "often",
+   "tags": "предл."
+  },
+  {
+   "word": "через",
+   "level": "often",
+   "tags": "предл."
+  }
+ ],
+ "ambiguous": [
+  {
+   "word": "надо",
+   "clitic": "предлог: надо мной",
+   "stressed": "предикатив: н+адо идти",
+   "level": "normal"
+  },
+  {
+   "word": "перед",
+   "clitic": "предлог: перед домом",
+   "stressed": "существительное: пер+ёд",
+   "level": "often"
+  },
+  {
+   "word": "или",
+   "clitic": "союз, примыкает к следующему слову",
+   "stressed": "противопоставление: +или … +или",
+   "level": "often"
+  }
+ ],
+ "hyphen_tails": [
+  "де",
+  "ка",
+  "нибудь",
+  "то"
+ ]
+}

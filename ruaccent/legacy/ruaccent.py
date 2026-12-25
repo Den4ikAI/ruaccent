@@ -21,7 +21,8 @@ OMOGRAPH_MODELS = (
     "tiny", "tiny2", "tiny2.1",
 )
 VOWELS = set("аеёиоуыэюяАЕЁИОУЫЭЮЯ")
-PACKAGE_DIR = str(pathlib.Path(__file__).resolve().parent)
+# the package directory is ruaccent/, not ruaccent/legacy/: 1.x versions downloaded models there
+PACKAGE_DIR = str(pathlib.Path(__file__).resolve().parent.parent)
 
 
 class _SpanLookup:
